@@ -20,6 +20,12 @@ function showScreen(screenId) {
     targetScreen.style.display = "block";
   }
 }
+function colorChange() {
+  const newColor = prompt("Enter a new theme color (e.g., #ff0000):");
+  document.body.style.setProperty("--body-color", newColor);
+  document.getElementById("accountManagementScreen").style.setProperty("--screen-color", newColor);
+}
+document.getElementById("themeColorButton").addEventListener("click", colorChange);
 document.getElementById("loginButton").addEventListener("click", login);
 document.getElementById("manageAccountsButton").addEventListener("click", () => {
   showScreen("accountManagementScreen");
