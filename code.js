@@ -1,3 +1,4 @@
+/* Maybe add functionality to the theme color button (themeColorButton)? */
 const STORAGE_KEY = "recipe_app_accounts";
 let type = "";
 let experience = "";
