@@ -43,3 +43,13 @@ button:hover {
 #forgotAccountButton {
   margin-top: 2rem;
 }
+#themeColorMenu {
+    background-color: transparent;
+    color: white;
+}
+#themeColorMenu label {
+    color: white;
+}
+#themeColorMenu h3 {
+    color: white;
+}

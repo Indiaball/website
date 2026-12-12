@@ -1,4 +1,10 @@
-
+const DEFAULT_THEME_COLOR = "#00ffff";
+const THEME_STORAGE_KEY = "recipe_app_theme";
+const themeColorButton = document.getElementById("themeColorButton");
+const themeColorMenu = document.getElementById("themeColorMenu");
+const themeColorPicker = document.getElementById("themeColorPicker");
+const resetThemeButton = document.getElementById("resetThemeButton");
+const closeThemeButton = document.getElementById("closeThemeButton");
 const STORAGE_KEY = "recipe_app_accounts";
 let type = "";
 let experience = "";
@@ -20,12 +26,42 @@ function showScreen(screenId) {
     targetScreen.style.display = "block";
   }
 }
-function colorChange() {
-  const newColor = prompt("Enter a new theme color (e.g., #ff0000):");
-  document.body.style.setProperty("--body-color", newColor);
-  document.getElementById("accountManagementScreen").style.setProperty("--screen-color", newColor);
+function applyTheme(color) {
+    document.documentElement.style.setProperty(
+        "--theme-color", color
+    );
+    document.documentElement.style.setProperty(
+        "--body-color", color
+    );
+    document.documentElement.style.setProperty(
+        "--screen-color", color
+    );
+    themeColorPicker.value = color;
 }
-document.getElementById("themeColorButton").addEventListener("click", colorChange);
+themeColorButton.addEventListener("click", function() {
+    themeColorMenu.style.display = "block";
+});
+themeColorPicker.addEventListener("input", function() {
+    const selectedColor = themeColorPicker.value;
+    applyTheme(selectedColor);
+    localStorage.setItem(
+        THEME_STORAGE_KEY,
+        selectedColor
+    );
+});
+resetThemeButton.addEventListener("click", function() {
+    applyTheme(DEFAULT_THEME_COLOR);
+    localStorage.removeItem(THEME_STORAGE_KEY);
+});
+closeThemeButton.addEventListener("click", function() {
+    themeColorMenu.style.display = "none";
+});
+const savedTheme = localStorage.getItem(THEME_STORAGE_KEY);
+if (savedTheme && /^#[0-9a-fA-F]{6}$/.test(savedTheme)) {
+    applyTheme(savedTheme);
+} else {
+    applyTheme(DEFAULT_THEME_COLOR);
+}
 document.getElementById("loginButton").addEventListener("click", login);
 document.getElementById("manageAccountsButton").addEventListener("click", () => {
   showScreen("accountManagementScreen");
