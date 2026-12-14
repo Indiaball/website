@@ -5,13 +5,13 @@ body {
   align-items: center;
   min-height: 100vh;
   margin: 0;
-  background: linear-gradient(to bottom, #000000, #000000, var(--body-color, #00ffff));
+  background: linear-gradient(to bottom, var(--top-color, #000000), var(--mid-color, #000000), var(--bottom-color, #00ffff));
 }
 .screen {
   padding: 20px;
   border: 1px solid #000000;
   border-radius: 8px;
-  background: linear-gradient(to bottom, #000000, #000000, var(--screen-color, #00ffff));
+  background: linear-gradient(to bottom, var(--top-color, #000000), var(--mid-color, #000000), var(--bottom-color, #00ffff));
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0);
 }
 h1 {
