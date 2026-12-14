@@ -1,4 +1,5 @@
 const DEFAULT_TOP_COLOR = "#000000";
+const DEFAULT_MID_COLOR = "#000000";
 const DEFAULT_BOTTOM_COLOR = "#00ffff";
 const THEME_STORAGE_KEY = "recipe_app_theme";
 const STORAGE_KEY = "recipe_app_accounts";
