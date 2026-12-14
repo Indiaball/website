@@ -1,3 +1,4 @@
+{ // Code (abstraction to avoid global scope pollution)
 const DEFAULT_TOP_COLOR = "#000000";
 const DEFAULT_MID_COLOR = "#000000";
 const DEFAULT_BOTTOM_COLOR = "#00ffff";
@@ -189,46 +190,46 @@ function recipe() {
         setRecipeDisplay("https://www.kingarthurbaking.com/recipes/caraway-rye-bread-recipe", "https://images.unsplash.com/photo-1509440159596-0249088772ff", "Caraway Rye Bread");
     }
     else if (experience === "Novice" && type === "Spicy") {
-        setRecipeDisplay("https://theprofessionalchef.com", "https://images.unsplash.com/photo-1518492104633-130d0cc84637", "Zesty Spicy Swordfish");
+        setRecipeDisplay("https://theprofessionalchef.com/zesty-spicy-swordfish", "https://images.unsplash.com/photo-1518492104633-130d0cc84637", "Zesty Spicy Swordfish");
     }
     else if (experience === "Novice" && type === "Sour") {
-        setRecipeDisplay("https://www.dianekochilas.com", "https://images.unsplash.com/photo-1621996346565-e3dbc353d2e5", "Greek Lemon Garlic Olive Oil Pasta");
+        setRecipeDisplay("https://www.dianekochilas.com/easy-greek-lemon-garlic-olive-oil-pasta/", "https://images.unsplash.com/photo-1621996346565-e3dbc353d2e5", "Greek Lemon Garlic Olive Oil Pasta");
     }
     else if (experience === "Intermediate" && type === "Sweet") {
-        setRecipeDisplay("https://www.kingarthurbaking.com", "https://images.unsplash.com/photo-1621303837174-89787a7d4729", "Carrot Cake");
+        setRecipeDisplay("https://www.kingarthurbaking.com/recipes/king-arthurs-carrot-cake-recipe", "https://images.unsplash.com/photo-1621303837174-89787a7d4729", "Carrot Cake");
     }
     else if (experience === "Intermediate" && type === "Savory") {
-        setRecipeDisplay("https://www.kingarthurbaking.com", "https://images.unsplash.com/photo-1551183053-bf91a1d81141", "Cheese Ravioli");
+        setRecipeDisplay("https://www.kingarthurbaking.com/recipes/cheese-ravioli-recipe", "https://images.unsplash.com/photo-1551183053-bf91a1d81141", "Cheese Ravioli");
     }
     else if (experience === "Intermediate" && type === "Spicy") {
-        setRecipeDisplay("https://savoryspin.com", "https://images.unsplash.com/photo-1547592180-85f173990554", "Spicy Cauliflower Soup");
+        setRecipeDisplay("https://theprofessionalchef.com/spicy-cauliflower-soup", "https://images.unsplash.com/photo-1547592180-85f173990554", "Spicy Cauliflower Soup");
     }
     else if (experience === "Intermediate" && type === "Sour") {
-        setRecipeDisplay("https://www.dianekochilas.com", "https://images.unsplash.com/photo-1622973536968-3ead9e780960", "Crispy Cauliflower Pasta");
+        setRecipeDisplay("https://www.dianekochilas.com/recipes/crispy-cauliflower-pasta-recipe", "https://images.unsplash.com/photo-1622973536968-3ead9e780960", "Crispy Cauliflower Pasta");
     }
     else if (experience === "Advanced" && type === "Sweet") {
-        setRecipeDisplay("https://www.kingarthurbaking.com", "https://images.unsplash.com/photo-1578985545062-69928b1d9587", "Chocolate Mousse Cake");
+        setRecipeDisplay("https://www.kingarthurbaking.com/recipes/chocolate-mousse-cake-recipe", "https://images.unsplash.com/photo-1578985545062-69928b1d9587", "Chocolate Mousse Cake");
     }
     else if (experience === "Advanced" && type === "Savory") {
-        setRecipeDisplay("https://www.kingarthurbaking.com", "https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb", "Pasta with Herb Butter");
+        setRecipeDisplay("https://www.kingarthurbaking.com/recipes/pasta-with-herb-butter-recipe", "https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb", "Pasta with Herb Butter");
     }
     else if (experience === "Advanced" && type === "Spicy") {
-        setRecipeDisplay("https://www.bettycrocker.com", "https://images.unsplash.com/photo-1567620832903-9fc6debc209f", "Habanero Buffalo Wings");
+        setRecipeDisplay("https://www.bettycrocker.com/recipes/habanero-buffalo-wings-recipe", "https://images.unsplash.com/photo-1567620832903-9fc6debc209f", "Habanero Buffalo Wings");
     }
     else if (experience === "Advanced" && type === "Sour") {
-        setRecipeDisplay("https://www.dianekochilas.com", "https://images.unsplash.com/photo-1559847844-5315695dadae", "Octopus with Orange and Olives");
+        setRecipeDisplay("https://www.dianekochilas.com/recipes/octopus-with-orange-and-olives-recipe", "https://images.unsplash.com/photo-1559847844-5315695dadae", "Octopus with Orange and Olives");
     }
     else if (experience === "Expert" && type === "Sweet") {
-        setRecipeDisplay("https://www.kingarthurbaking.com", "https://images.unsplash.com/photo-1571115764595-644a1f56a55c", "Princess Cake");
+        setRecipeDisplay("https://www.kingarthurbaking.com/recipes/princess-cake-recipe", "https://images.unsplash.com/photo-1571115764595-644a1f56a55c", "Princess Cake");
     }
     else if (experience === "Expert" && type === "Savory") {
-        setRecipeDisplay("https://www.kingarthurbaking.com", "https://images.unsplash.com/photo-1509440159596-0249088772ff", "Pain de Campagne");
+        setRecipeDisplay("https://www.kingarthurbaking.com/recipes/pain-de-campagne-recipe", "https://images.unsplash.com/photo-1509440159596-0249088772ff", "Pain de Campagne");
     }
     else if (experience === "Expert" && type === "Spicy") {
-        setRecipeDisplay("https://omnivorescookbook.com", "https://images.unsplash.com/photo-1544025162-d76694265947", "Cumin Beef");
+        setRecipeDisplay("https://omnivorescookbook.com/recipes/cumin-beef-recipe", "https://images.unsplash.com/photo-1544025162-d76694265947", "Cumin Beef");
     }
     else if (experience === "Expert" && type === "Sour") {
-        setRecipeDisplay("https://www.dianekochilas.com", "https://images.unsplash.com/photo-1476124369491-e7addf5db371", "Green Risotto with Shrimp");
+        setRecipeDisplay("https://www.dianekochilas.com/recipes/green-risotto-with-shrimp-recipe", "https://images.unsplash.com/photo-1476124369491-e7addf5db371", "Green Risotto with Shrimp");
     }
     else {
         alert("No recipe found.");
@@ -247,3 +248,4 @@ document.getElementById("backButton2").addEventListener("click", () => {
     document.getElementById("experienceDropdown").value = "Select";
     document.getElementById("typeDropdown").value = "Select";
 });
+}
