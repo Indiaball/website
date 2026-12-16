@@ -1,4 +1,3 @@
-{ // Code (abstraction to avoid global scope pollution)
 const DEFAULT_TOP_COLOR = "#000000";
 const DEFAULT_MID_COLOR = "#000000";
 const DEFAULT_BOTTOM_COLOR = "#00ffff";
@@ -248,4 +247,3 @@ document.getElementById("backButton2").addEventListener("click", () => {
     document.getElementById("experienceDropdown").value = "Select";
     document.getElementById("typeDropdown").value = "Select";
 });
-}
